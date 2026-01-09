@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node / React
+frontend/node_modules/
+frontend/build/
+
+# Environment / secrets
+.env
+
+# Data / cache
+data/
+*.log
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
