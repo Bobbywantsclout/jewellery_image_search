@@ -1,0 +1,13 @@
+torch==2.9.1
+torchvision==0.24.1
+torchaudio==2.9.1
+
+faiss-cpu==1.13.2
+numpy
+scikit-learn==1.4.2
+pillow==10.3.0
+opencv-python==4.10.0.84
+pyqt5==5.15.10
+tqdm==4.66.4
+matplotlib==3.8.4
+python-dotenv==1.0.1
